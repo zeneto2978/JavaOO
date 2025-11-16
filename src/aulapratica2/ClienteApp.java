@@ -4,7 +4,7 @@ public class ClienteApp {
 
     public static void main(String[] args){
 
-        ClientePF clientePF = new ClientePF("xxxxxhxhx", "bairro tal", "12345678901");
+        ClientePF clientePF = new ClientePF("yyyyyyyy", "bairro tal", "12345678901");
         ClientePJ clientePj = new ClientePJ("gggggg", "bairro fulano", "009990907765554");
 
         System.out.println("cliente pf dados: " + clientePF.getNome() + " " + clientePF.getEndereco());
